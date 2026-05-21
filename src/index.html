@@ -1,11 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Template</title>
-</head>
-<body>
-    <h1>Template</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Scheme Generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-container">
+        <input type="color" id="favcolor" name="favcolor" value="#f55a5a" />
+        <div class="custom-select">
+          <select>
+            <option value="monochrome">Monochrome</option>
+            <option value="monochrome-dark">Monochrome-dark</option>
+            <option value="monochrome-light">Monochrome-light</option>
+            <option value="analogic">Analogic</option>
+            <option value="complement">Complement</option>
+            <option value="analogic-complement">Analogic-complement</option>
+            <option value="triad">Triad</option>
+          </select>
+        </div>
+        <button class="color-btn">Get color scheme</button>
+      </div>
+      <div class="color-scheme-container">
+        <div class="color-container">
+          <div class="color one"></div>
+          <span class="hex">#F55A5A</span>
+        </div>
+        <div class="color-container">
+          <div class="color two"></div>
+          <span class="hex">#2B283A</span>
+        </div>
+        <div class="color-container">
+          <div class="color three"></div>
+          <span class="hex">#FBF3AB</span>
+        </div>
+        <div class="color-container">
+          <div class="color four"></div>
+          <span class="hex">#AAD1B6</span>
+        </div>
+        <div class="color-container">
+          <div class="color five"></div>
+          <span class="hex">#A626D3</span>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
