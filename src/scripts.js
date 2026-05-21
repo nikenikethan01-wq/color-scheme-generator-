@@ -13,12 +13,9 @@ colorBtn.addEventListener("click", () => {
       const divContainers = document.querySelectorAll(".color-container")
 
       hexCode.forEach((hex, hexIndex) => {
-        divContainers.forEach((div, divIndex) => {
-          if (hexIndex === divIndex) {
-            div.querySelector(".color").style.backgroundColor = hex
-            div.querySelector(".hex").textContent = hex
-          }
-        })
+        divContainers[hexIndex].querySelector(".color").style.backgroundColor =
+          hex
+        divContainers[hexIndex].querySelector(".hex").textContent = hex
       })
     })
 })
